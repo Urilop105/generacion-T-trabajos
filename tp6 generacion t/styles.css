@@ -1,0 +1,94 @@
+/* Estilos generales */
+body {
+  font-family: Arial, sans-serif;
+  margin: 20px;
+}
+h1 {
+  text-align: center;
+  margin-bottom: 30px;
+}
+section {
+  margin-bottom: 40px;
+}
+.item {
+  background: lightblue;
+  border: 1px solid #333;
+  padding: 15px;
+  text-align: center;
+  margin: 5px;
+}
+
+/* Ejercicio 1: Contenedor Flex Básico */
+.contenedor1 {
+  display: flex; /* activa Flexbox */
+  border: 2px solid black;
+  padding: 10px;
+}
+
+/* Ejercicio 2: Dirección y Envoltura */
+.contenedor2 {
+  display: flex;
+  flex-direction: row; /* podés cambiar a row-reverse, column, column-reverse */
+  flex-wrap: wrap; /* permite que los ítems bajen si no entran */
+  border: 2px dashed green;
+  padding: 10px;
+}
+
+/* Ejercicio 3: Alineación y Justificación */
+.contenedor3 {
+  display: flex;
+  justify-content: space-around; /* espacio entre ítems en el eje principal */
+  align-items: center;           /* alineación en el eje cruzado */
+  height: 150px;
+  border: 2px dashed red;
+}
+
+/* Ejercicio 4: Orden y Flexibilidad Individual */
+.contenedor4 {
+  display: flex;
+  border: 2px solid orange;
+  padding: 10px;
+}
+.item1 {
+  order: 2; /* cambia el orden */
+  flex: 1;  /* ocupa espacio flexible */
+}
+.item2 {
+  order: 1;
+  flex: 2;  /* ocupa más espacio */
+}
+.item3 {
+  order: 3;
+  align-self: flex-end; /* alineación distinta solo para este ítem */
+}
+
+/* Ejercicio 5: Layout Completo con Flexbox */
+.layout {
+  display: flex;
+  flex-direction: column;
+  border: 3px solid black;
+  min-height: 400px;
+}
+.header, .footer {
+  background: #333;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+.main {
+  display: flex;
+  flex: 1;
+}
+.sidebar {
+  background: lightgray;
+  flex: 1;
+  padding: 20px;
+}
+.contenido {
+  background: lightyellow;
+  flex: 3;
+  padding: 20px;
+}
+.footer {
+  background: #555;
+}

@@ -1,0 +1,26 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 20px;
+  background: beige;
+}
+
+h1 {
+  text-align: center;
+}
+
+.lista {
+  display: flex;
+  gap: 16px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.usuario {
+  background: #fff;
+  border: 1px solid #3498db;
+  border-radius: 8px;
+  padding: 12px;
+  width: 200px;
+  text-align: center;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}

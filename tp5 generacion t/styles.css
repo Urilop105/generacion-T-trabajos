@@ -1,0 +1,82 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+}
+
+/* Ejercicio 1: Modelo de Caja */
+.caja {
+    width: 200px;
+    height: 100px;
+    padding: 20px;
+    border: 5px solid black;
+    margin: 10px;
+    background-color: lightblue;
+}
+.content-box {
+    box-sizing: content-box;
+}
+.border-box {
+    box-sizing: border-box;
+    background-color: lightgreen;
+}
+
+/* Ejercicio 2: Posicionamiento */
+.pos {
+    width: 100px;
+    height: 100px;
+    margin: 10px;
+    color: white;
+    text-align: center;
+    line-height: 100px;
+}
+.static {
+    position: static;
+    background-color: blue;
+}
+.relative {
+    position: relative;
+    top: 20px;
+    left: 20px;
+    background-color: green;
+}
+.absolute {
+    position: absolute;
+    top: 100px;
+    left: 300px;
+    background-color: red;
+}
+.fixed {
+    position: fixed;
+    bottom: 10px;
+    right: 10px;
+    background-color: purple;
+}
+
+/* Ejercicio 3: Propiedad Display */
+.inline {
+    display: inline;
+    background-color: yellow;
+}
+.block {
+    display: block;
+    background-color: orange;
+}
+.inline-block {
+    display: inline-block;
+    background-color: pink;
+    width: 150px;
+}
+.oculto {
+    display: block;
+    background-color: gray;
+}
+#ejercicio3:hover .oculto {
+    display: none; /* se oculta al pasar el mouse sobre la sección */
+}
+
+/* Ejercicio 4: Google Fonts */
+.google-font {
+    font-family: 'Roboto', sans-serif;
+    font-size: 20px;
+    color: darkblue;
+}

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Trabajo Práctico N°9 - Formularios</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <h1>Formulario de Prestadores de Servicios</h1>
+
+  <!-- Ejercicio 1 y 2: Formulario básico con organización semántica -->
+  <form action="https://formspree.io/f/tu-endpoint" method="POST">
+
+    <!-- Datos Personales -->
+    <fieldset>
+      <legend>Datos Personales</legend>
+
+      <label for="nombre">Nombre completo:</label>
+      <input type="text" id="nombre" name="nombre" required minlength="3" placeholder="Ej: Juan Pérez">
+
+      <label for="email">Correo electrónico:</label>
+      <input type="email" id="email" name="email" required placeholder="Ej: correo@ejemplo.com">
+
+      <label for="telefono">Teléfono:</label>
+      <input type="tel" id="telefono" name="telefono" 
+             pattern="[0-9]{10}" 
+             placeholder="Ej: 1122334455 (10 dígitos)" required>
+    </fieldset>
+
+    <!-- Tipo de Servicio -->
+    <fieldset>
+      <legend>Tipo de Servicio</legend>
+
+      <label for="servicio">Seleccione su servicio:</label>
+      <select id="servicio" name="servicio" required>
+        <option value="">-- Seleccione --</option>
+        <option value="electricidad">Electricidad</option>
+        <option value="plomeria">Plomería</option>
+        <option value="gas">Gas</option>
+        <option value="pintura">Pintura</option>
+        <option value="otro">Otro</option>
+      </select>
+
+      <label for="experiencia">Años de experiencia:</label>
+      <input type="number" id="experiencia" name="experiencia" min="0" max="50" required>
+    </fieldset>
+
+    <!-- Documentación -->
+    <fieldset>
+      <legend>Documentación</legend>
+
+      <label for="cv">Suba su CV:</label>
+      <input type="file" id="cv" name="cv" accept=".pdf,.doc,.docx" required>
+    </fieldset>
+
+    <!-- Mensaje -->
+    <fieldset>
+      <legend>Mensaje</legend>
+
+      <label for="mensaje">Mensaje adicional:</label>
+      <textarea id="mensaje" name="mensaje" rows="5" placeholder="Escriba un detalle de su servicio"></textarea>
+    </fieldset>
+
+    <!-- Botón -->
+    <button type="submit">Enviar Formulario</button>
+  </form>
+
+</body>
+</html>

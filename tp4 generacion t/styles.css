@@ -1,0 +1,122 @@
+/* Ejercicio 1: 5 maneras distintas de seleccionar #especial */
+#especial { background-color: lightblue; }                 /* id */
+div#especial { background-color: lightgreen; }             /* etiqueta + id */
+.contenedor #especial { background-color: lightpink; }     /* contexto */
+*[id="especial"] { background-color: lightgoldenrodyellow; } /* atributo */
+:where(#especial) { background-color: lightcoral; }        /* where() */
+
+/* Ejercicio 2: elementos pares en .lista-items */
+.lista-items li:nth-child(even) {
+    background-color: #dfe6e9;
+}
+
+/* Ejercicio 3: pseudo-clases y pseudo-elementos */
+p::first-letter {
+    font-size: 20px;
+    font-weight: bold;
+    color: darkblue;
+}
+p::selection {
+    background-color: yellow;
+}
+input:focus {
+    border: 2px solid red;
+}
+button:hover {
+    background-color: orange;
+    cursor: pointer;
+}
+
+/* Ejercicio 5: clase .destacado */
+.destacado {
+    color: red;
+}
+
+/* Ejercicio 6: primer párrafo de cada sección en negrita */
+section p:first-of-type {
+    font-weight: bold;
+}
+
+/* Ejercicio 7: divs hijos directos */
+div > div {
+    border: 1px solid black;
+    padding: 5px;
+}
+
+/* Ejercicio 8: último li de lista ordenada */
+.lista-ordenada li:last-child {
+    font-size: 20px;
+}
+
+/* Ejercicio 9: enlaces sin target="_blank" */
+a:not([target="_blank"]) {
+    text-decoration: underline;
+}
+
+/* Ejercicio 10: párrafos dentro de un article */
+article p {
+    line-height: 2;
+}
+
+/* Ejercicio 11: h2 con span */
+h2 span {
+    color: purple;
+}
+
+/* Ejercicio 12: imágenes con alt */
+img[alt] {
+    border: 2px solid green;
+}
+
+/* Ejercicio 13: tercer li en lista desordenada */
+.lista-desordenada li:nth-child(3) {
+    font-style: italic;
+}
+
+/* Ejercicio 14: filas impares en tabla */
+table tr:nth-child(odd) {
+    background-color: #f1f2f6;
+}
+
+/* Ejercicio 15: div con al menos dos clases */
+div[class*=" "] {
+    box-shadow: 3px 3px 10px gray;
+}
+
+/* Ejercicio 16: hover sobre button (ya incluido arriba) */
+
+/* Ejercicio 17: input text en form */
+form input[type="text"] {
+    border: 2px solid blue;
+}
+
+/* Ejercicio 18: párrafo después de h3 */
+h3 + p {
+    color: darkred;
+}
+
+/* Ejercicio 19: enlaces visitados */
+a:visited {
+    opacity: 0.7;
+}
+
+/* Ejercicio 20: strong dentro de p */
+p strong {
+    color: darkgreen;
+}
+
+/* Ejercicio 21: input deshabilitado */
+input:disabled {
+    background-color: lightgray;
+    color: gray;
+}
+
+/* Ejercicio 22: li dentro de nav */
+nav li {
+    margin: 10px 0;
+}
+
+/* Ejercicio 23: clase con palabra "importante" */
+[class*="importante"] {
+    font-weight: bold;
+}

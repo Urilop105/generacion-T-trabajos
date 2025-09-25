@@ -1,0 +1,84 @@
+/* Estilos generales */
+body {
+  font-family: Arial, sans-serif;
+  margin: 20px;
+}
+h1 {
+  text-align: center;
+  margin-bottom: 30px;
+}
+section {
+  margin-bottom: 40px;
+}
+.item {
+  background: lightblue;
+  border: 1px solid #333;
+  padding: 15px;
+  text-align: center;
+  margin: 5px;
+}
+
+/* Ejercicio 1: Grid Básico */
+.grid1 {
+  display: grid;
+  grid-template-columns: 1fr 1fr; /* dos columnas iguales */
+  grid-template-rows: 100px 100px; /* dos filas iguales */
+  border: 2px solid black;
+}
+
+/* Ejercicio 2: Áreas de Grid */
+.grid2 {
+  display: grid;
+  grid-template-areas:
+    "header header"
+    "sidebar content"
+    "footer footer";
+  grid-template-columns: 1fr 3fr; /* sidebar más chica que contenido */
+  grid-template-rows: auto 1fr auto;
+  border: 2px dashed green;
+}
+.header { grid-area: header; background: lightcoral; padding: 20px; }
+.sidebar { grid-area: sidebar; background: lightgray; padding: 20px; }
+.content { grid-area: content; background: lightyellow; padding: 20px; }
+.footer { grid-area: footer; background: lightseagreen; padding: 20px; }
+
+/* Ejercicio 3: Espaciado y Alineación */
+.grid3 {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px; /* espacio entre filas y columnas */
+  justify-items: center; /* centra cada ítem en horizontal */
+  align-items: center;   /* centra en vertical */
+  height: 200px;
+  border: 2px dashed red;
+}
+.especial {
+  justify-self: end; /* alineación distinta solo para este */
+  align-self: start;
+  background: lightgreen;
+}
+
+/* Ejercicio 4: Ubicación Avanzada con Líneas */
+.grid4 {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  grid-auto-rows: 100px;
+  gap: 10px;
+  border: 2px solid orange;
+}
+.largo {
+  grid-column: span 2; /* ocupa 2 columnas */
+  background: pink;
+}
+
+/* Responsivo con media query */
+@media (max-width: 600px) {
+  .grid2 {
+    grid-template-areas:
+      "header"
+      "content"
+      "sidebar"
+      "footer";
+    grid-template-columns: 1fr; /* se apilan en pantallas chicas */
+  }
+}
